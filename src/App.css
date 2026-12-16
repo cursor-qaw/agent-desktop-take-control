@@ -27,7 +27,7 @@
 .todo-form {
   display: flex;
   gap: 0.5rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
 }
 
 .todo-input {
@@ -58,6 +58,23 @@
 
 .todo-add:hover {
   background: #1d4ed8;
+}
+
+.todo-test {
+  display: block;
+  margin: 0 0 1.25rem;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.todo-test:hover {
+  background: #dbeafe;
 }
 
 .todo-empty {
