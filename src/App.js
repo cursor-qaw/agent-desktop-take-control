@@ -3,6 +3,10 @@ import './App.css';
 
 let nextId = 1;
 
+function logTestMessage() {
+  console.log("I'm gonna make him an offer he can't refuse");
+}
+
 function App() {
   const [todos, setTodos] = useState([]);
   const [draft, setDraft] = useState('');
@@ -28,7 +32,12 @@ function App() {
   return (
     <div className="app">
       <main className="todo-panel">
-        <h1 className="todo-title">To-do</h1>
+        <header className="todo-header">
+          <h1 className="todo-title">To-do</h1>
+          <button type="button" className="test-button" onClick={logTestMessage}>
+            Test
+          </button>
+        </header>
 
         <form className="todo-form" onSubmit={addTodo}>
           <label htmlFor="new-todo" className="visually-hidden">
